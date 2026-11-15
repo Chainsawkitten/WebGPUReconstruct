@@ -3,7 +3,7 @@ import os
 import subprocess
 from pathlib import Path
 
-version = (2, 1)
+version = (3, 0)
 # Increment the file version whenever a change is introduced.
 fileVersion = 24
 
